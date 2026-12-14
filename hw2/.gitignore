@@ -1,0 +1,15 @@
+/data/
+/.cache/
+/.venv/
+/.packages/
+/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.cbm
+*.onnx
+*.pt
+*.pth
+*.parquet
+*.pkl
+*.joblib
+*.part
